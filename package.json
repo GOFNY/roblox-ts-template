@@ -6,10 +6,10 @@
 		"lint": "eslint src",
 		"format": "prettier --check src",
 		"format:fix": "prettier --write src",
-		"compile": "rbxtsc",
-		"build": "pnpm compile && rojo build -o game.rbxl",
+		"compile": "rogen write && rbxtsc",
+		"build": "pnpm compile && rogen build -o game.rbxl",
 		"build:deploy": "lune run deploy-build",
-		"dev": "pnpm compile && concurrently -k -n ts,rojo \"rbxtsc -w\" \"rojo serve\"",
+		"dev": "pnpm compile && concurrently -k -n rogen,ts,rojo \"rogen write --watch\" \"rbxtsc -w\" \"rojo serve\"",
 		"test": "testez-companion-cli"
 	},
 	"packageManager": "pnpm@12.18.0",
