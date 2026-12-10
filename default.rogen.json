@@ -7,6 +7,7 @@
     "shared": "ReplicatedStorage/shared",
     "server": "ServerScriptService/server",
     "client": "StarterPlayer/StarterPlayerScripts/client",
+    "*.spec*": "ServerScriptService/server",
     "*": "ReplicatedStorage/shared"
   },
   "compiledPath": "out",
