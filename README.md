@@ -8,6 +8,7 @@ Includes a GitHub Actions CI/CD pipeline for automated staging and production de
 
 - [Rojo](<https://rojo.space/>) \- Syncs code from your local editor directly into Roblox Studio.
 - [Roblox-TS](<https://roblox-ts.com/>) \- Compiles TypeScript into Luau, bringing strict static typing to Roblox development.
+- [TestEZ](https://roblox.github.io/testez/) \- A BDD-style testing framework for writing and running tests in Roblox.
 
 ### Structure
 
@@ -27,6 +28,7 @@ roblox-ts-game/
 ├── package.json                 # Project dependencies and scripts
 ├── pnpm-lock.yaml               # Dependency lockfile
 ├── rokit.toml                   # Development tools and versions
+├── testez-companion.toml        # Test configuration
 └── tsconfig.json                # TypeScript configuration
 ```
 
@@ -66,6 +68,22 @@ pnpm dev
 Open Roblox Studio and connect using the Rojo plugin.
 
 And all done\!
+
+## Testing
+
+Tests run inside Roblox Studio using [TestEZ Companion CLI](https://github.com/jackTabsCode/testez-companion-cli).
+
+### Plugin setup
+
+Download the TestEZ Companion plugin from the [latest CLI release](https://github.com/jackTabsCode/testez-companion-cli/releases/latest) and place it in your Roblox Studio plugins folder.
+
+### Running tests
+
+1. Start the development server with `pnpm dev`.
+2. Open Roblox Studio and connect using the Rojo plugin.
+3. In another terminal, run `pnpm test`.
+
+Keep Studio open while the tests run.
 
 ## Deploy
 
@@ -145,6 +163,7 @@ The assets key must have access to the assets place. The publishing key must hav
 - `pnpm compile`: Compile the project.
 - `pnpm build`: Build the project.
 - `pnpm dev`: Run watch and serve in parallel.
+- `pnpm test`: Run tests in the open Roblox Studio instance.
 
 ## License
 

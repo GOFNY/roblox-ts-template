@@ -9,7 +9,8 @@
 		"compile": "rbxtsc",
 		"build": "pnpm compile && rojo build -o game.rbxl",
 		"build:deploy": "lune run deploy-build",
-		"dev": "pnpm compile && concurrently -k -n ts,rojo \"rbxtsc -w\" \"rojo serve\""
+		"dev": "pnpm compile && concurrently -k -n ts,rojo \"rbxtsc -w\" \"rojo serve\"",
+		"test": "testez-companion-cli"
 	},
 	"packageManager": "pnpm@12.18.0",
 	"devDependencies": {
@@ -30,5 +31,8 @@
 		"roblox-ts": "^3.0.0",
 		"typescript": "5.9.3",
 		"typescript-eslint": "^8.74.0"
+	},
+	"dependencies": {
+		"@rbxts/testez": "0.4.2-ts.0"
 	}
 }

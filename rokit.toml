@@ -5,4 +5,5 @@
 
 [tools]
 rojo = "rojo-rbx/rojo@7.7.0"
+testez-companion-cli = "jackTabsCode/testez-companion-cli@0.1.4"
 lune = "lune-org/lune@0.10.5"

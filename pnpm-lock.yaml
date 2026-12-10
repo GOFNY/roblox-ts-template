@@ -165,6 +165,10 @@ settings:
 importers:
 
   .:
+    dependencies:
+      '@rbxts/testez':
+        specifier: 0.4.2-ts.0
+        version: 0.4.2-ts.0
     devDependencies:
       '@eslint/js':
         specifier: ^10.0.1
@@ -306,6 +310,9 @@ packages:
 
   '@rbxts/compiler-types@3.0.0-types.0':
     resolution: {integrity: sha512-VGOHJPoL7+56NTatMGqQj3K7xWuzEV+aP4QD5vZiHu+bcff3kiTmtoadaF6NkJrmwfFAvbsd4Dg764ZjWNceag==}
+
+  '@rbxts/testez@0.4.2-ts.0':
+    resolution: {integrity: sha512-8Q+OG9ddTD2P3aARCuRKpPqUBvuifgSnHvQMZ6jBMqUzxhIysnb0l4c3vnnaQnvdyZ1OW9tKxcdEHMGTb67uOw==}
 
   '@rbxts/types@1.0.963':
     resolution: {integrity: sha512-mfyQRUvo76YyBw1XufnSUR1BnnHtGVLSp1h0erSZm9yCYUz4zu+lfusUQ6iA9Q064GmAAABI6316gJ1TYY53fA==}
@@ -1109,6 +1116,8 @@ snapshots:
   '@pkgr/core@0.3.6': {}
 
   '@rbxts/compiler-types@3.0.0-types.0': {}
+
+  '@rbxts/testez@0.4.2-ts.0': {}
 
   '@rbxts/types@1.0.963': {}
 
