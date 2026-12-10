@@ -3,4 +3,5 @@
 /out
 *.rbxl*
 *.tsbuildinfo
+*.project.json
 flamework.build

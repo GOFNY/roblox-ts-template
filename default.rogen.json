@@ -1,0 +1,41 @@
+{
+  "name": "roblox-ts-template",
+  "sourcePaths": [
+    "src"
+  ],
+  "routes": {
+    "shared": "ReplicatedStorage/shared",
+    "server": "ServerScriptService/server",
+    "client": "StarterPlayer/StarterPlayerScripts/client",
+    "*": "ReplicatedStorage/shared"
+  },
+  "compiledPath": "out",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "rbxts_include": {
+        "$path": "include",
+        "node_modules": {
+          "$className": "Folder",
+          "@rbxts": {
+            "$path": "node_modules/@rbxts"
+          }
+        }
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService"
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "StarterPlayerScripts": {
+        "$className": "StarterPlayerScripts"
+      }
+    }
+  },
+  "globIgnorePaths": [
+    "**/package.json",
+    "**/tsconfig.json"
+  ]
+}
