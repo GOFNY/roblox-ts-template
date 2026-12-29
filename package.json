@@ -9,7 +9,7 @@
 		"compile": "rogen write && rbxtsc",
 		"build": "pnpm compile && rogen build -o game.rbxl",
 		"build:deploy": "lune run deploy-build",
-		"dev": "pnpm compile && concurrently -k -n rogen,ts,rojo \"rogen write --watch\" \"rbxtsc -w\" \"rojo serve\"",
+		"dev": "pnpm compile && concurrently -k -n rogen,ts \"rogen serve\" \"rbxtsc -w\"",
 		"test": "testez-companion-cli"
 	},
 	"packageManager": "pnpm@12.18.0",
