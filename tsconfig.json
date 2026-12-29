@@ -14,8 +14,10 @@
 		"moduleDetection": "force",
 		"strict": true,
 		"target": "ESNext",
-		"typeRoots": ["node_modules/@rbxts"],
+		"typeRoots": ["node_modules/@rbxts", "node_modules/@flamework"],
 		"skipLibCheck": true,
+		"experimentalDecorators": true,
+		"plugins": [{ "transform": "rbxts-transformer-flamework" }],
 
 		// configurable
 		"rootDir": "src",
